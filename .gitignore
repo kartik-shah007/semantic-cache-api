@@ -1,0 +1,30 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# NuGet
+packages/
+
+# Publish output
+publish/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# App secrets
+secrets.json
+
+# Node modules (if any frontend exists)
+node_modules/
